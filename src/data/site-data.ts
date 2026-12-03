@@ -62,35 +62,6 @@ export const services = [
     bookingUrl: "https://wa.me/447496959998?text=Hi%20Masami%2C%20I%27d%20like%20to%20book%20a%20Craniosacral%20Session%20in%20London.",
   },
   {
-    slug: "mother-baby",
-    name: "Craniosacral Mother & Baby",
-    location: "Glastonbury",
-    fullName: "Craniosacral Mother & Baby | Glastonbury",
-    tagline: "Gentle support for mothers and their little ones",
-    duration: "1 hr",
-    price: "£70",
-    priceAmount: 70,
-    description:
-      "For pregnant mothers — CST offers a safe and deeply relaxing treatment to have throughout your pregnancy. The benefits of the treatments can be experienced at different levels:\n\n• Alleviate physical pain and symptoms including spinal and pelvis pain, rib/back pain, headaches, indigestion.\n• Help to settle the nervous system and hormonal balance reducing stress and anxiety.\n• Promote profound relaxation creating a field where mummy and baby can feel a deep sense of connection and bonding.\n\nFor mothers and babies — CST offers gentle hands-on treatment that relieves stress in your baby's head, neck, and spine. It helps babies settle, feed, and sleep better. Because both bodies are connected, we often treat mothers and babies together.\n\nBenefits for Baby:\n• Colic and Reflux: Eases tummy tension.\n• Birth Strain: Releases muscle tightness from difficult or fast births.\n• Feeding: Helps the jaw relax for better latching.\n• Sleep: Calms the nervous system so they rest easier.\n\nBenefits for Mother:\n• Nervous System: Relaxes the body and lowers stress hormones.\n• Recovery: Eases pelvic and back pain from pregnancy and delivery.\n• Bonding: Calming both of you together builds a stronger connection.\n\nI provide home visits for mother and baby treatments within a 15 mile radius of Glastonbury.\nPlease contact me directly at masami@luminousrebirth.com or 07496 959998 for more detail.",
-    whatToExpect: [
-      "Gentle, safe touch suitable for all stages",
-      "You remain fully clothed throughout",
-      "Flexible session structure to accommodate baby's needs",
-      "Home visits available within 15 miles of Glastonbury",
-    ],
-    benefits: [
-      "Alleviate physical pain and symptoms",
-      "Settle the nervous system and hormonal balance",
-      "Promote profound relaxation and bonding",
-      "Help babies settle, feed, and sleep better",
-      "Support for birth trauma recovery",
-    ],
-    image:
-      "https://static.wixstatic.com/media/c1e158_a04f25ea6eea4ae18952eb9feffed8ed~mv2.jpg",
-    bookingType: "whatsapp",
-    bookingUrl: "https://wa.me/447496959998?text=Hi%20Masami%2C%20I%27d%20like%20to%20book%20a%20Craniosacral%20Mother%20%26%20Baby%20session.",
-  },
-  {
     slug: "energy-healing",
     name: "Energy Healing",
     location: "Remote",

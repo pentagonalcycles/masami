@@ -10,6 +10,10 @@ import { MapPin, Clock, Award, Heart } from "lucide-react";
 import { SacredJourneysBanner } from "@/components/SacredJourneysBanner";
 import { RetreatFeatureCard } from "@/components/RetreatFeatureCard";
 
+const visibleServices = services.filter(
+  (service) => service.slug !== "mother-baby" && service.slug !== "emergency"
+);
+
 export default function Home() {
   return (
     <>
@@ -109,7 +113,7 @@ export default function Home() {
             </div>
           </FadeIn>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {services.map((service, i) => (
+            {visibleServices.map((service, i) => (
               <FadeIn key={service.slug} delay={i * 0.1}>
                 <ServiceCard
                   slug={service.slug}

@@ -45,14 +45,6 @@ export function Footer() {
               </li>
               <li>
                 <Link
-                  href="/services/mother-baby"
-                  className="hover:text-gold transition-colors"
-                >
-                  Mother & Baby
-                </Link>
-              </li>
-              <li>
-                <Link
                   href="/services/energy-healing"
                   className="hover:text-gold transition-colors"
                 >
