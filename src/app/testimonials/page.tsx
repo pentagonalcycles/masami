@@ -17,7 +17,7 @@ export default function TestimonialsPage() {
             <h1 className="heading-xl text-white mb-4">Testimonials</h1>
             <p className="text-white/80 max-w-xl text-body">
               Real stories from those who have experienced the transformative
-              power of craniosacral therapy and energy healing with Masami.
+              power of craniosacral therapy and energy healing with Masami Isis.
             </p>
           </FadeIn>
         </div>

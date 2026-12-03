@@ -43,7 +43,7 @@ export function ContactForm() {
           Message Sent
         </h3>
         <p className="text-text-light">
-          Thank you for reaching out. Masami will respond within 24-48 hours.
+          Thank you for reaching out. Masami Isis will respond within 24-48 hours.
         </p>
       </div>
     );

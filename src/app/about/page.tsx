@@ -5,9 +5,9 @@ import { qualifications } from "@/data/site-data";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "About Masami",
+  title: "About Masami Isis",
   description:
-    "Learn about Masami Noro's journey from finance to energy healing. Discover her approach to craniosacral therapy and her qualifications.",
+    "Learn about Masami Isis's journey from finance to energy healing. Discover her approach to craniosacral therapy and her qualifications.",
 };
 
 export default function AboutPage() {
@@ -18,7 +18,7 @@ export default function AboutPage() {
         <div className="container-wide">
           <FadeIn>
             <p className="text-gold tracking-[0.3em] uppercase text-sm mb-3">
-              Meet Masami
+              Meet Masami Isis
             </p>
             <h1 className="heading-xl text-white mb-4">
               My Unfolding Journey to Self
@@ -75,7 +75,7 @@ export default function AboutPage() {
                 <div className="relative aspect-[2/3] rounded-2xl overflow-hidden mb-8">
                   <Image
                     src="https://static.wixstatic.com/media/c1e158_84a6d3440fbc4b858e6136a4de75515e~mv2.jpg"
-                    alt="Masami Noro"
+                    alt="Masami Isis"
                     fill
                     className="object-cover"
                     sizes="(max-width: 1024px) 100vw, 40vw"
@@ -120,7 +120,7 @@ export default function AboutPage() {
               <p className="text-gold font-heading text-lg mt-4">
                 In love and light,
                 <br />
-                Masami
+                Masami Isis
               </p>
             </div>
           </FadeIn>

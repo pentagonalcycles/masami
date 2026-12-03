@@ -7,7 +7,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Get in touch with Masami Noro for craniosacral therapy and energy healing sessions. Based in Glastonbury, available in London and remotely.",
+    "Get in touch with Masami Isis for craniosacral therapy and energy healing sessions. Based in Glastonbury, available in London and remotely.",
 };
 
 export default function ContactPage() {
@@ -23,7 +23,7 @@ export default function ContactPage() {
             <h1 className="heading-xl text-white mb-4">Contact</h1>
             <p className="text-white/80 max-w-xl text-body">
               Have a question about sessions or want to discuss how
-              craniosacral therapy can help? Masami will respond within 24-48
+              craniosacral therapy can help? Masami Isis will respond within 24-48
               hours.
             </p>
           </FadeIn>
@@ -86,7 +86,7 @@ masami@luminousrebirth.com
                           rel="noopener noreferrer"
                           className="text-text-light text-sm hover:text-gold transition-colors"
                         >
-                          @masami.noro
+                          Masami Isis on Instagram
                         </a>
                       </div>
                     </div>

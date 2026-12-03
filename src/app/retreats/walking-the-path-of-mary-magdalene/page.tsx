@@ -448,14 +448,14 @@ export default function MaryMagdaleneRetreatPage() {
               Ready to Walk the Path?
             </h2>
             <p className="text-white/70 text-body max-w-lg mx-auto mb-8">
-              Contact Masami to receive the full itinerary brochure or ask any
+              Contact Masami Isis to receive the full itinerary brochure or ask any
               questions about this sacred journey.
             </p>
             <a
               href="mailto:masami@luminousrebirth.com"
               className="btn-primary"
             >
-              Contact Masami
+              Contact Masami Isis
             </a>
           </FadeIn>
         </div>

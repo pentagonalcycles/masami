@@ -36,7 +36,6 @@ Tasks that still need to be completed before and after launch.
 ### 6. Update Business Address ✅
 - Updated Glastonbury address to: No 10 High Street, Glastonbury BA6 9DU
 - Updated in `src/app/services/craniosacral-glastonbury/page.tsx`
-- Updated in `src/app/services/mother-baby/page.tsx` (with "and home visits")
 - Updated in `src/app/contact/page.tsx` (with "and home visits")
 - Changes committed and pushed to GitHub
 - Vercel auto-deployed the updates
@@ -50,16 +49,18 @@ Tasks that still need to be completed before and after launch.
 - Place them in `public/images/`
 - Update image paths in `src/data/site-data.ts` and page files
 - Delete the Wix CDN references once local images are in place
-- **Done:** Retreat images (Mary Magdalene flyer + Masami walking photo) already added to `public/images/retreats/`
+- **Done:** Retreat images (Mary Magdalene flyer + Masami Isis walking photo) already added to `public/images/retreats/`
 
 ### 7. Wire Gift Card Purchase ✅
 - Footer eGift Card link now points to WhatsApp with pre-filled message
 - Clients can inquire about gift cards directly via WhatsApp
 
-### 8. Update Mother & Baby Clinic Section
-- Home page collaboration section updated with "coming soon" message for new low-cost clinic ✅
-- Mother & Baby service text — **needs review** (see `CHANGE-I-REVIEW.md`)
-- Clinic details to be added when new set-up is ready
+### 8. Remove Mother & Baby and Emergency Assistance Listings ✅
+- Removed the `/services/mother-baby` page, its data, all navigation/footer links, and its sitemap entry
+- Removed the Mother & Baby and Emergency Assistance cards from the home page and Services index
+- Removed Emergency Assistance from the header Services dropdown and footer Services menu
+- Removed the Mother & Baby Low-Cost Clinic section from the home page
+- Emergency Assistance detail page remains accessible by direct URL only
 
 ### 9. Update MM Pilgrimage Itinerary ✅
 - Replaced old itinerary with updated version from PDF (Oct 10-17)
@@ -68,7 +69,7 @@ Tasks that still need to be completed before and after launch.
 
 ### 10. Add Real Blog Content
 - The journal has 3 placeholder articles
-- Write or commission real content based on Masami's expertise
+- Write or commission real content based on Masami Isis's expertise
 - Consider migrating to MDX for richer content (embedded components, images)
 
 ## Enhancements (Nice to Have)
@@ -89,7 +90,7 @@ Tasks that still need to be completed before and after launch.
 - Use a lightweight solution like `cookieconsent` or build a simple one
 
 ### 12. Add a Video Introduction
-- If Masami has or creates a short video introduction
+- If Masami Isis has or creates a short video introduction
 - Embed on the About page and/or homepage hero
 
 ### 13. Multi-Language Support

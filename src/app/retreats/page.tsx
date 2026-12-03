@@ -16,7 +16,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Sacred Journeys & Retreats",
   description:
-    "Join Masami on transformative pilgrimages to sacred sites. Experience deep meditation, energy healing, and spiritual connection in breathtaking locations.",
+    "Join Masami Isis on transformative pilgrimages to sacred sites. Experience deep meditation, energy healing, and spiritual connection in breathtaking locations.",
 };
 
 export default function RetreatsPage() {
@@ -229,14 +229,14 @@ export default function RetreatsPage() {
                           Ready to join this sacred journey?
                         </p>
                         <p className="text-sm text-white/80 mb-4">
-                          Contact Masami to receive the full itinerary brochure
+                          Contact Masami Isis to receive the full itinerary brochure
                           or ask any questions.
                         </p>
                         <a
                           href={`mailto:${retreat.contactEmail}`}
                           className="btn-primary text-sm"
                         >
-                          Contact Masami
+                          Contact Masami Isis
                         </a>
                       </div>
                     </div>
@@ -319,7 +319,7 @@ export default function RetreatsPage() {
                 icon: Sparkles,
                 title: "Energy Healing",
                 description:
-                  "Experience Masami's unique blend of energy healing practices in powerful, sacred settings.",
+                  "Experience Masami Isis's unique blend of energy healing practices in powerful, sacred settings.",
               },
               {
                 icon: MapPin,

@@ -43,7 +43,7 @@ export function RetreatInquiryForm() {
           Interest Registered
         </h3>
         <p className="text-text-light">
-          Thank you for your interest in our sacred journeys. Masami will be in
+          Thank you for your interest in our sacred journeys. Masami Isis will be in
           touch as soon as retreat details are confirmed.
         </p>
       </div>

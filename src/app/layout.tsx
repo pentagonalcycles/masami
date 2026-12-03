@@ -20,18 +20,18 @@ const dmSans = DM_Sans({
 
 export const metadata: Metadata = {
   title: {
-    default: "Masami Noro | Craniosacral Therapy & Energy Healing",
+    default: "Masami Isis | Craniosacral Therapy & Energy Healing",
     template: "%s | Luminous Rebirth",
   },
   description:
-    "Craniosacral Therapy and Energy Healing in Glastonbury, London and remotely. Masami Noro offers transformative healing sessions for physical and emotional wellbeing.",
+    "Craniosacral Therapy and Energy Healing in Glastonbury, London and remotely. Masami Isis offers transformative healing sessions for physical and emotional wellbeing.",
   keywords: [
     "craniosacral therapy",
     "energy healing",
     "Glastonbury",
     "London",
     "holistic healing",
-    "Masami Noro",
+    "Masami Isis",
     "Luminous Rebirth",
     "remote healing",
     "mother and baby craniosacral",
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_GB",
     siteName: "Luminous Rebirth",
-    title: "Masami Noro | Craniosacral Therapy & Energy Healing",
+    title: "Masami Isis | Craniosacral Therapy & Energy Healing",
     description:
       "Craniosacral Therapy and Energy Healing in Glastonbury, London and remotely.",
   },
@@ -73,7 +73,7 @@ export default function RootLayout({
                 "Craniosacral Therapy and Energy Healing in Glastonbury, London and remotely.",
               founder: {
                 "@type": "Person",
-                name: "Masami Noro",
+                name: "Masami Isis",
               },
               areaServed: ["Glastonbury, Somerset, UK", "London, UK"],
               serviceType: [

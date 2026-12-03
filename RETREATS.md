@@ -62,7 +62,7 @@ You will see the existing retreat(s) listed. **Copy the last retreat block** (fr
 | `fullDescription` | Longer description for the retreats page | `"The call to..."` |
 | `highlights` | List of 4–6 experiences | See format below |
 | `tripDetails` | Practical info | See format below |
-| `contactEmail` | Email for inquiries | `"masami@luminousearth.com"` |
+| `contactEmail` | Email for inquiries | `"masami@luminousrebirth.com"` |
 | `status` | **Critical:** Where it appears on the page | `"upcoming"` or `"past"` |
 
 ### How `status` Works
@@ -194,7 +194,7 @@ Here is a full example you can copy and adapt:
       startEnd: "Begins in Ubud (14:00 on 15th) | Ends with airport drop-off",
       activityLevel: "Moderate. Some walking on uneven terrain",
     },
-    contactEmail: "masami@luminousearth.com",
+    contactEmail: "masami@luminousrebirth.com",
     status: "upcoming",
   },
 ```

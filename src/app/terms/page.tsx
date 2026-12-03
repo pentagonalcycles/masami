@@ -53,7 +53,7 @@ export default function TermsPage() {
 
             <h2 className="heading-sm text-charcoal">5. Limitation of Liability</h2>
             <p>
-              Luminous Rebirth and Masami Noro shall not be liable for any
+              Luminous Rebirth and Masami Isis shall not be liable for any
               indirect, incidental, or consequential damages arising from the
               use of our services.
             </p>

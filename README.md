@@ -1,6 +1,6 @@
 # Luminous Rebirth
 
-Website for Masami Noro -- Craniosacral Therapy and Energy Healing in Glastonbury, London, and remotely.
+Website for Masami Isis -- Craniosacral Therapy and Energy Healing in Glastonbury, London, and remotely.
 
 **Domain:** [luminousrebirth.com](https://www.luminousrebirth.com)
 
@@ -44,7 +44,7 @@ src/
     globals.css         # Design system (Tailwind v4 theme)
     sitemap.ts          # Auto-generated XML sitemap
     robots.ts           # SEO robots.txt
-    about/page.tsx      # About Masami
+    about/page.tsx      # About Masami Isis
     contact/page.tsx    # Contact form + info
     testimonials/page.tsx # Filterable testimonials
     journal/page.tsx    # Blog index
@@ -56,9 +56,8 @@ src/
       page.tsx                          # Services index
       craniosacral-glastonbury/page.tsx  # Individual service
       craniosacral-london/page.tsx
-      mother-baby/page.tsx
       energy-healing/page.tsx
-      emergency/page.tsx
+      emergency/page.tsx                # Direct URL only (not in nav or service cards)
     privacy-policy/page.tsx
     terms/page.tsx
     cancellation-policy/page.tsx
@@ -76,7 +75,7 @@ src/
     TestimonialCarousel.tsx # Manual carousel with arrow navigation (1 card at a time)
     NewsletterSignup.tsx    # Email capture form
     ContactForm.tsx         # Contact form component
-    WixBookingsEmbed.tsx    # Wix Bookings integration
+    WixBookingsEmbed.tsx    # WhatsApp booking links
     RetreatInquiryForm.tsx  # Retreat interest/inquiry form
     RetreatFeatureCard.tsx  # Featured retreat card (home page)
     SacredJourneysBanner.tsx # Full-width banner image

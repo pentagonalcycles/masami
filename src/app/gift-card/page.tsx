@@ -59,7 +59,7 @@ export default function GiftCardPage() {
                 Contact to Purchase
               </Link>
               <p className="text-xs text-text-muted mt-4">
-                For now, gift cards are arranged directly. Contact Masami to
+                For now, gift cards are arranged directly. Contact Masami Isis to
                 arrange your gift.
               </p>
             </div>

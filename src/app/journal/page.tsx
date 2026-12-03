@@ -29,7 +29,7 @@ const posts = [
     slug: "healing-journey",
     title: "The Healing Journey: What to Expect",
     excerpt:
-      "A guide to what happens before, during, and after a healing session with Masami.",
+      "A guide to what happens before, during, and after a healing session with Masami Isis.",
     date: "2024-11-15",
     category: "General",
   },

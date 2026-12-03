@@ -15,7 +15,6 @@ const navLinks = [
       { href: "/services/craniosacral-glastonbury", label: "Craniosacral | Glastonbury" },
       { href: "/services/craniosacral-london", label: "Craniosacral | London" },
       { href: "/services/energy-healing", label: "Energy Healing" },
-      { href: "/services/emergency", label: "Emergency Assistance" },
     ],
   },
   { href: "/about", label: "About" },

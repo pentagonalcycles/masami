@@ -49,7 +49,7 @@ export function SacredJourneysBanner({ heroImage }: SacredJourneysBannerProps) {
             </FadeIn>
             <FadeIn delay={0.2}>
               <p className="text-white/80 text-body mb-8">
-                Join Masami on pilgrimages to sacred sites, where ancient wisdom
+                Join Masami Isis on pilgrimages to sacred sites, where ancient wisdom
                 meets deep healing. Immerse yourself in breathtaking landscapes,
                 guided meditation, and transformative energy work.
               </p>

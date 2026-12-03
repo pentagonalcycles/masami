@@ -22,7 +22,7 @@ export default function Home() {
         <div className="absolute inset-0">
           <Image
             src="https://static.wixstatic.com/media/c1e158_b325459c93c3416eb9aab720e8f9a439~mv2.jpg"
-            alt="Masami Noro, Craniosacral and Energy Healing"
+            alt="Masami Isis, Craniosacral and Energy Healing"
             fill
             className="object-cover"
             priority
@@ -47,7 +47,7 @@ export default function Home() {
             <FadeIn delay={0.2}>
               <p className="text-white/80 text-body max-w-lg mb-8">
                 Experience the transformative power of craniosacral therapy and
-                energy healing with Masami Noro. Sessions available in
+                energy healing with Masami Isis. Sessions available in
                 Glastonbury, London, and remotely worldwide.
               </p>
             </FadeIn>
@@ -57,7 +57,7 @@ export default function Home() {
                   Book a Session
                 </Link>
                 <Link href="/about" className="btn-secondary border-white/40 text-white hover:bg-white/10 hover:border-white">
-                  Meet Masami
+                  Meet Masami Isis
                 </Link>
               </div>
             </FadeIn>
@@ -138,7 +138,7 @@ export default function Home() {
               <div className="relative aspect-[3/4] rounded-2xl overflow-hidden">
                 <Image
                   src="https://static.wixstatic.com/media/c1e158_84a6d3440fbc4b858e6136a4de75515e~mv2.jpg"
-                  alt="Masami Noro"
+                  alt="Masami Isis"
                   fill
             className="object-cover object-[center_20%]"
                   sizes="(max-width: 1024px) 100vw, 50vw"
@@ -148,18 +148,18 @@ export default function Home() {
             <FadeIn direction="right" delay={0.1}>
               <div>
                 <p className="text-gold tracking-[0.3em] uppercase text-sm mb-3">
-                  About Masami
+                  About Masami Isis
                 </p>
                 <h2 className="heading-lg text-charcoal mb-6">
                   Awaken Your True Self
                 </h2>
                 <p className="text-text text-body mb-4">
-                  Masami possesses a unique ability to connect with the subtle
+                  Masami Isis possesses a unique ability to connect with the subtle
                   energies that flow within each individual. Her approach is
                   deeply intuitive, honouring the unique journey of each soul.
                 </p>
                 <p className="text-text-light mb-6">
-                  Though raised in France, Masami grew up immersed in her
+                  Though raised in France, Masami Isis grew up immersed in her
                   Japanese legacy centred on energy and the unmanifest. Her path
                   has been shaped by yoga, extreme endurance sports, meditation, and a
                   decade of exploration in energy healing and craniosacral
@@ -172,7 +172,7 @@ export default function Home() {
                   capacity.
                 </p>
                 <Link href="/about" className="btn-secondary">
-                  Read Masami&apos;s Story
+                  Read Masami Isis&apos;s Story
                 </Link>
               </div>
             </FadeIn>
@@ -251,7 +251,7 @@ export default function Home() {
               <h2 className="heading-lg text-charcoal">Let&apos;s Connect</h2>
               <p className="text-text-light max-w-lg mx-auto mt-4">
                 Have a question about sessions or want to discuss how
-                craniosacral therapy can help you? Send a message and Masami
+                craniosacral therapy can help you? Send a message and Masami Isis
                 will respond within 24-48 hours.
               </p>
             </div>

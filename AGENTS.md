@@ -12,7 +12,7 @@ Instructions for AI coding agents working on this project.
 
 ## Project Context (Migration Status)
 
-This project was originally developed on a **Linux Ubuntu desktop** by Marco (the original developer) and was migrated to a **macOS MacBook Air** controlled by Masami (the project owner) in **July 2026**.
+This project was originally developed on a **Linux Ubuntu desktop** by Marco (the original developer) and was migrated to a **macOS MacBook Air** controlled by Masami Isis (the project owner) in **July 2026**.
 
 | Detail | Value |
 |---|---|
@@ -28,12 +28,12 @@ This project was originally developed on a **Linux Ubuntu desktop** by Marco (th
 
 ### Who does what
 
-- **Masami** — project owner, pushes code to GitHub from macOS
+- **Masami Isis** — project owner, pushes code to GitHub from macOS
 - **Marco** — original developer, owns the Vercel account, manages DNS and Vercel settings
 
 ### Deployment workflow
 
-1. Masami makes changes locally
+1. Masami Isis makes changes locally
 2. AI agent runs `npm run lint && npm run build` to verify
 3. AI agent commits changes with descriptive message
 4. AI agent pushes to `main` branch via SSH (no password required)
@@ -64,7 +64,6 @@ This project was originally developed on a **Linux Ubuntu desktop** by Marco (th
 - Retreat page (`/retreats`) displays featured retreats from `site-data.ts` (general intro + featured retreat details + inquiry form)
 - Retreat page (`/retreats`) uses `RetreatInquiryForm` for interest registration
 - Cancellation policy page at `/cancellation-policy`
-- Home page shows `RetreatFeatureCard` for upcoming retreats
 - Home page shows `RetreatFeatureCard` for upcoming retreats
 - Use `FadeIn` wrapper for scroll-triggered animations
 - Tailwind classes only -- no inline styles, no CSS modules

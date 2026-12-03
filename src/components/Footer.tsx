@@ -20,7 +20,7 @@ export function Footer() {
             </Link>
             <p className="mt-4 text-sm leading-relaxed text-white/60">
               Craniosacral Therapy and Energy Healing in Glastonbury, London and
-              remotely with Masami Noro.
+              remotely with Masami Isis.
             </p>
           </div>
 
@@ -51,14 +51,6 @@ export function Footer() {
                   Energy Healing (Remote)
                 </Link>
               </li>
-              <li>
-                <Link
-                  href="/services/emergency"
-                  className="hover:text-gold transition-colors"
-                >
-                  Emergency Assistance
-                </Link>
-              </li>
             </ul>
           </div>
 
@@ -67,7 +59,7 @@ export function Footer() {
             <ul className="space-y-2 text-sm">
               <li>
                 <Link href="/about" className="hover:text-gold transition-colors">
-                  About Masami
+                  About Masami Isis
                 </Link>
               </li>
               <li>
@@ -88,7 +80,7 @@ export function Footer() {
               </li>
               <li>
                 <a
-                  href="https://wa.me/447496959998?text=Hi%20Masami%2C%20I%27m%20interested%20in%20purchasing%20a%20gift%20card."
+                  href="https://wa.me/447496959998?text=Hi%20Masami%20Isis%2C%20I%27m%20interested%20in%20purchasing%20a%20gift%20card."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hover:text-gold transition-colors"

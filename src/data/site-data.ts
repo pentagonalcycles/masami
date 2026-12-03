@@ -29,7 +29,7 @@ export const services = [
     image:
       "https://static.wixstatic.com/media/c1e158_ca9f5a826f3a4823a9b45efd74c27dd0~mv2.jpg",
     bookingType: "whatsapp",
-    bookingUrl: "https://wa.me/447496959998?text=Hi%20Masami%2C%20I%27d%20like%20to%20book%20a%20Craniosacral%20Session%20in%20Glastonbury.",
+    bookingUrl: "https://wa.me/447496959998?text=Hi%20Masami%20Isis%2C%20I%27d%20like%20to%20book%20a%20Craniosacral%20Session%20in%20Glastonbury.",
   },
   {
     slug: "craniosacral-london",
@@ -59,7 +59,7 @@ export const services = [
     image:
       "https://static.wixstatic.com/media/c1e158_f6601ebca67d4f4687bd6809a1f4382f~mv2.jpg",
     bookingType: "whatsapp",
-    bookingUrl: "https://wa.me/447496959998?text=Hi%20Masami%2C%20I%27d%20like%20to%20book%20a%20Craniosacral%20Session%20in%20London.",
+    bookingUrl: "https://wa.me/447496959998?text=Hi%20Masami%20Isis%2C%20I%27d%20like%20to%20book%20a%20Craniosacral%20Session%20in%20London.",
   },
   {
     slug: "energy-healing",
@@ -71,11 +71,11 @@ export const services = [
     price: "£70",
     priceAmount: 70,
     description:
-      "Remote energy healing works across distance to clear energetic blockages, restore balance, and support your body's natural healing capacity. Using intuitive and multidimensional approaches, Masami facilitates profound shifts from wherever you are in the world.",
+      "Remote energy healing works across distance to clear energetic blockages, restore balance, and support your body's natural healing capacity. Using intuitive and multidimensional approaches, Masami Isis facilitates profound shifts from wherever you are in the world.",
     whatToExpect: [
       "Session conducted via Zoom or phone",
       "You relax in a comfortable space at home",
-      "Masami works intuitively with your energy field",
+      "Masami Isis works intuitively with your energy field",
       "Post-session feedback and integration guidance",
     ],
     benefits: [
@@ -88,7 +88,7 @@ export const services = [
     image:
       "https://static.wixstatic.com/media/c1e158_f11740e7bb6644c59727226b3cc3174f~mv2.jpg",
     bookingType: "whatsapp",
-    bookingUrl: "https://wa.me/447496959998?text=Hi%20Masami%2C%20I%27d%20like%20to%20book%20an%20Energy%20Healing%20session%20(Remote).",
+    bookingUrl: "https://wa.me/447496959998?text=Hi%20Masami%20Isis%2C%20I%27d%20like%20to%20book%20an%20Energy%20Healing%20session%20(Remote).",
   },
   {
     slug: "emergency",
@@ -115,7 +115,7 @@ export const services = [
     image:
       "https://static.wixstatic.com/media/97e6aa_993631817cfa4fc5b844330875f6a69c~mv2.jpg",
     bookingType: "whatsapp",
-    bookingUrl: "https://wa.me/447496959998?text=Hi%20Masami%2C%20I%20need%20urgent%20Emergency%20Assistance.",
+    bookingUrl: "https://wa.me/447496959998?text=Hi%20Masami%20Isis%2C%20I%20need%20urgent%20Emergency%20Assistance.",
   },
 ];
 
@@ -123,7 +123,7 @@ export const testimonials = [
   {
     id: 1,
     quote:
-      "Masami is my dear friend of many years, and she carries years of self-healing experience. This is clearly reflected in her energy healing and craniosacral therapy sessions. I have had the opportunity to work with her both in person and remotely, and each session has been unique. Every time, there is depth — something moves.\n\nWhat makes her work exceptional is the way she weaves these two modalities together. I have experienced the power and seamlessness of this integration, as she goes to the core, identifies what is ready to release, and supports real change.\n\nWorking with Masami is deeply settling. She is calm, composed, and fully present, and the way she moves her hands is so effortless and precise that you often feel an immediate shift. Her intuition and multidimensional approach support movement across both physical and emotional layers, allowing what is ready to shift to move with clarity. Her connection with the Source is especially felt when she works with land energy — the field changes in a distinct way, and the difference is tangible.\n\nI am deeply grateful for Masami's work and for the way her sessions continue to support real movement and change in my healing journey.",
+      "Masami Isis is my dear friend of many years, and she carries years of self-healing experience. This is clearly reflected in her energy healing and craniosacral therapy sessions. I have had the opportunity to work with her both in person and remotely, and each session has been unique. Every time, there is depth — something moves.\n\nWhat makes her work exceptional is the way she weaves these two modalities together. I have experienced the power and seamlessness of this integration, as she goes to the core, identifies what is ready to release, and supports real change.\n\nWorking with Masami Isis is deeply settling. She is calm, composed, and fully present, and the way she moves her hands is so effortless and precise that you often feel an immediate shift. Her intuition and multidimensional approach support movement across both physical and emotional layers, allowing what is ready to shift to move with clarity. Her connection with the Source is especially felt when she works with land energy — the field changes in a distinct way, and the difference is tangible.\n\nI am deeply grateful for Masami Isis's work and for the way her sessions continue to support real movement and change in my healing journey.",
     name: "Zeenat",
     title: "Spiritual Artist & Energy Healer",
     location: "Portugal",
@@ -132,7 +132,7 @@ export const testimonials = [
   {
     id: 2,
     quote:
-      "I first met Masami at one of the most painful moments of my life. I had been suffering for days with a severe tooth abscess, the pain was unbearable, and my face was swollen. Painkillers did nothing, and I was utterly exhausted.\n\nI had never tried craniosacral therapy before and, to be honest, I was a little sceptical. But desperation makes you open-minded, and something about Masami's calm, confident presence made me feel I was in good hands.\n\nWhat happened next was nothing short of incredible. After just 20 minutes with Masami, the pain eased by around 80% and the swelling in my face visibly reduced. By the next morning, the pain had completely gone. I felt like myself again, something I hadn't thought possible so quickly.\n\nMasami's work is more than just a therapy, it's a gift. Her skill, gentleness, and genuine care shine through in everything she does. I am deeply grateful for what she did for me, and I would recommend her without hesitation to anyone seeking real, transformative healing.",
+      "I first met Masami Isis at one of the most painful moments of my life. I had been suffering for days with a severe tooth abscess, the pain was unbearable, and my face was swollen. Painkillers did nothing, and I was utterly exhausted.\n\nI had never tried craniosacral therapy before and, to be honest, I was a little sceptical. But desperation makes you open-minded, and something about Masami Isis's calm, confident presence made me feel I was in good hands.\n\nWhat happened next was nothing short of incredible. After just 20 minutes with Masami Isis, the pain eased by around 80% and the swelling in my face visibly reduced. By the next morning, the pain had completely gone. I felt like myself again, something I hadn't thought possible so quickly.\n\nMasami Isis's work is more than just a therapy, it's a gift. Her skill, gentleness, and genuine care shine through in everything she does. I am deeply grateful for what she did for me, and I would recommend her without hesitation to anyone seeking real, transformative healing.",
     name: "Johannes",
     title: "",
     location: "London",
@@ -141,7 +141,7 @@ export const testimonials = [
   {
     id: 3,
     quote:
-      "The remote healing sessions I did with Masami were very very effective in freeing up blocked energy and facilitating the energy flow back to what it should be. I could at several points during the session physically even feel the energy shifting and unblocking. I felt much better and lighter after every session and will continue to do these with Masami.",
+      "The remote healing sessions I did with Masami Isis were very very effective in freeing up blocked energy and facilitating the energy flow back to what it should be. I could at several points during the session physically even feel the energy shifting and unblocking. I felt much better and lighter after every session and will continue to do these with Masami Isis.",
     name: "Fazila",
     title: "",
     location: "Mumbai",
@@ -150,7 +150,7 @@ export const testimonials = [
   {
     id: 4,
     quote:
-      "Masami conducts her work with pinpoint precision and highly skilled accuracy. She gets direct to the source of whatever needs rebalancing and realigning to allow you to step into a more liberated and true existence. She accesses cosmic frequencies and anchors them here into the physical through touch and word, setting you on your centred path with empowered clarity; at lightning speed.",
+      "Masami Isis conducts her work with pinpoint precision and highly skilled accuracy. She gets direct to the source of whatever needs rebalancing and realigning to allow you to step into a more liberated and true existence. She accesses cosmic frequencies and anchors them here into the physical through touch and word, setting you on your centred path with empowered clarity; at lightning speed.",
     name: "Tiamat",
     title: "",
     location: "Ibiza",
@@ -159,7 +159,7 @@ export const testimonials = [
   {
     id: 5,
     quote:
-      "I began working with Masami in 2018, first through in-person healing sessions and later through distant healing as I moved. At the time, I was navigating significant life changes and felt the need for energetic support. I was also deeply curious about energy healing and Masami's unique way of sharing it.\n\nMasami is profoundly connected — to the Divine, to energy, and to her own deep and devoted practice. Her presence is both grounding and luminous, and she brings a rare authenticity to her work. It has been inspiring to witness her continuous evolution, always expanding her knowledge and deepening her practice. She truly walks the talk.\n\nEvery healing session with Masami feels like a gift. Sometimes, she has helped me work through specific physical or emotional challenges; other times, her healing has brought a profound sense of balance and harmony. Her presence, intuition, and deep energetic connection make her work truly one of a kind.\n\nIf you are considering a session with Masami, don't hesitate — she is a powerful, wise soul whose support is both transformative and deeply nourishing.",
+      "I began working with Masami Isis in 2018, first through in-person healing sessions and later through distant healing as I moved. At the time, I was navigating significant life changes and felt the need for energetic support. I was also deeply curious about energy healing and Masami Isis's unique way of sharing it.\n\nMasami Isis is profoundly connected — to the Divine, to energy, and to her own deep and devoted practice. Her presence is both grounding and luminous, and she brings a rare authenticity to her work. It has been inspiring to witness her continuous evolution, always expanding her knowledge and deepening her practice. She truly walks the talk.\n\nEvery healing session with Masami Isis feels like a gift. Sometimes, she has helped me work through specific physical or emotional challenges; other times, her healing has brought a profound sense of balance and harmony. Her presence, intuition, and deep energetic connection make her work truly one of a kind.\n\nIf you are considering a session with Masami Isis, don't hesitate — she is a powerful, wise soul whose support is both transformative and deeply nourishing.",
     name: "Virginie",
     title: "Yoga Teacher",
     location: "Belgium",
@@ -168,7 +168,7 @@ export const testimonials = [
   {
     id: 6,
     quote:
-      "Son énergie est pure, douce et bienveillante. Des soins énergétiques puissants qui vous guident et vous transportent. Capable de vous transcender et de vous réaligner en une seule séance. Masami a ce dont on a besoin — inné, précieux et insaisissable.",
+      "Son énergie est pure, douce et bienveillante. Des soins énergétiques puissants qui vous guident et vous transportent. Capable de vous transcender et de vous réaligner en une seule séance. Masami Isis a ce dont on a besoin — inné, précieux et insaisissable.",
     name: "Caroline",
     title: "",
     location: "France",
@@ -177,7 +177,7 @@ export const testimonials = [
   {
     id: 7,
     quote:
-      "Masami is truly a talented individual. She is very intuitive and is able to adapt to many systems to help them to relax and release in resolved tension. She also combines spiritual insights so takes a multi dimensional approach. I have rarely worked with someone so talented and I have seen many practitioners. And given her own inner work she can help and adapt her approach to a wide variety of people.",
+      "Masami Isis is truly a talented individual. She is very intuitive and is able to adapt to many systems to help them to relax and release in resolved tension. She also combines spiritual insights so takes a multi dimensional approach. I have rarely worked with someone so talented and I have seen many practitioners. And given her own inner work she can help and adapt her approach to a wide variety of people.",
     name: "Aya",
     title: "Psychologist",
     location: "Glastonbury",
@@ -186,7 +186,7 @@ export const testimonials = [
   {
     id: 8,
     quote:
-      "My session with Masami was truly transformative. Her unique combination of deep intuition and gentle guidance created a safe and nurturing space, allowing me to explore and release long-held blockages that I didn't even realize I was carrying. I felt a profound shift in my energy, a renewed sense of clarity that had been missing for quite some time, and a deeper connection to my own inner wisdom — a connection that feels both grounding and expansive.\n\nHer work goes beyond mere healing; it's a catalyst, igniting a powerful journey of self-discovery and empowerment within me. It's not just about addressing what's broken; it's about uncovering the strength and potential that was there all along. I am deeply grateful for her support and the profound impact she has had on my life.",
+      "My session with Masami Isis was truly transformative. Her unique combination of deep intuition and gentle guidance created a safe and nurturing space, allowing me to explore and release long-held blockages that I didn't even realize I was carrying. I felt a profound shift in my energy, a renewed sense of clarity that had been missing for quite some time, and a deeper connection to my own inner wisdom — a connection that feels both grounding and expansive.\n\nHer work goes beyond mere healing; it's a catalyst, igniting a powerful journey of self-discovery and empowerment within me. It's not just about addressing what's broken; it's about uncovering the strength and potential that was there all along. I am deeply grateful for her support and the profound impact she has had on my life.",
     name: "Sunil",
     title: "Energetic Art Master",
     location: "Portugal",
@@ -200,7 +200,7 @@ export const retreats = {
   title: "Sacred Journeys & Retreats",
   subtitle: "Experience transformative pilgrimages to sacred sites",
   description:
-    "Join Masami on a transformative journey to connect with ancient wisdom traditions and elevate your spiritual consciousness. Our sacred pilgrimages offer a unique opportunity to step away from everyday life and immerse yourself in the beauty and tranquility of sacred spaces.",
+    "Join Masami Isis on a transformative journey to connect with ancient wisdom traditions and elevate your spiritual consciousness. Our sacred pilgrimages offer a unique opportunity to step away from everyday life and immerse yourself in the beauty and tranquility of sacred spaces.",
   longDescription:
     "Imagine yourself surrounded by breathtaking landscapes, engaged in deep meditation, and sharing profound experiences with a like-minded community. Our retreats are designed to provide a nurturing environment where you can gain new perspectives, deepen your spiritual connection, and return home feeling refreshed, rejuvenated, and inspired.",
   highlights: [
@@ -213,7 +213,7 @@ export const retreats = {
   galleryImages: [
     {
       src: "https://static.wixstatic.com/media/c1e158_c107ad10e662482abef96463c1921eac~mv2.jpg",
-      alt: "Masami at a sacred site",
+      alt: "Masami Isis at a sacred site",
     },
     {
       src: "https://static.wixstatic.com/media/97e6aa_c21d0285d26247ccafb7474abddf9489~mv2.jpeg",
@@ -287,14 +287,14 @@ export const customRetreats = {
   title: "Custom Retreats for Groups",
   subtitle: "A Journey Tailored to Your Circle",
   description:
-    "Masami offers bespoke retreat experiences designed specifically for your group. Whether you are a circle of friends, a corporate team, or a spiritual community seeking transformation, Masami will craft a sacred journey that meets your unique intentions and needs.",
+    "Masami Isis offers bespoke retreat experiences designed specifically for your group. Whether you are a circle of friends, a corporate team, or a spiritual community seeking transformation, Masami Isis will craft a sacred journey that meets your unique intentions and needs.",
   longDescription:
-    "From selecting the perfect location to curating daily practices, energy healing sessions, and sacred site visits, every element is customised to support your group's collective journey. Masami draws on her expertise in craniosacral therapy, energy healing, and sacred pilgrimage to create an unforgettable experience of depth, connection, and renewal.",
+    "From selecting the perfect location to curating daily practices, energy healing sessions, and sacred site visits, every element is customised to support your group's collective journey. Masami Isis draws on her expertise in craniosacral therapy, energy healing, and sacred pilgrimage to create an unforgettable experience of depth, connection, and renewal.",
   offerings: [
     {
       title: "Location Scouting",
       description:
-        "Masami will help you find the perfect sacred destination that aligns with your group's energy and intentions.",
+        "Masami Isis will help you find the perfect sacred destination that aligns with your group's energy and intentions.",
     },
     {
       title: "Curated Itinerary",
