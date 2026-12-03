@@ -273,7 +273,7 @@ export default function MaryMagdaleneRetreatPage() {
           <FadeIn>
             <div className="text-center mb-12">
               <p className="text-gold tracking-[0.3em] uppercase text-sm mb-3">
-                What's Covered
+                What&apos;s Covered
               </p>
               <h2 className="heading-lg text-charcoal mb-6">
                 Inclusions & Exclusions

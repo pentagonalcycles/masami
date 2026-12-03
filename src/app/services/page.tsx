@@ -6,8 +6,12 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Services",
   description:
-    "Explore craniosacral therapy sessions in Glastonbury and London, energy healing, mother & baby sessions, and emergency assistance.",
+    "Explore craniosacral therapy sessions in Glastonbury and London, and remote energy healing.",
 };
+
+const visibleServices = services.filter(
+  (service) => service.slug !== "mother-baby" && service.slug !== "emergency"
+);
 
 export default function ServicesPage() {
   return (
@@ -34,7 +38,7 @@ export default function ServicesPage() {
       <section className="section-padding">
         <div className="container-wide">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {services.map((service, i) => (
+            {visibleServices.map((service, i) => (
               <FadeIn key={service.slug} delay={i * 0.1}>
                 <ServiceCard
                   slug={service.slug}

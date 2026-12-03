@@ -18,8 +18,7 @@ export default function CraniosacralLondonPage() {
         <div className="mt-8 p-6 bg-cream rounded-xl">
           <h4 className="font-heading text-lg text-charcoal mb-2">Location</h4>
           <p className="text-text mb-3">
-            Holland Park Road, W14 8NA, right across from Leighton House and a short walk from
-            Kensington High Street station.
+            61 Kensington Church Street, W8 4BA.
           </p>
           <p className="text-text-light text-sm">
             Member of the Craniosacral Therapy Association UK and fully insured

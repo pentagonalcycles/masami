@@ -38,8 +38,6 @@ export const services = [
     fullName: "Craniosacral Session | Kensington, London",
     tagline: "Supporting your body's blueprint for optimal health",
     duration: "1 hr",
-    price: "£100",
-    priceAmount: 100,
     description:
       "Discover the gentle yet profound potential of Craniosacral Therapy—a deeply restorative treatment that supports your body's natural capacity to find balance, release tension and restore wellbeing.\n\nThis integrative bodywork uses subtle, listening touch to tap into the natural rhythms of your body, gently dissolving deeply held stress, chronic pain, and physical tension. At the heart of this practice is your craniosacral system—the vital network that houses, protects, and nourishes your central nervous system. By tuning into these delicate internal fluid rhythms. This whole person approach listens to the body as an interconnected system and not solely focus on individual symptoms.\n\nGentle, non-invasive and deeply nurturing, this therapy is suitable for people at all stages of life, from babies and children to adults.",
     whatToExpect: [

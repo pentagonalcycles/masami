@@ -1,10 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
 import { FadeIn } from "@/components/FadeIn";
-import { WixBookingLink, WhatsAppLink } from "@/components/WixBookingsEmbed";
+import { WixBookingLink } from "@/components/WixBookingsEmbed";
 import { testimonials } from "@/data/site-data";
 import { TestimonialCarousel } from "@/components/TestimonialCarousel";
-import { Clock, MapPin, PoundSterling, Check, MessageCircle, Phone } from "lucide-react";
+import { Clock, MapPin, PoundSterling, Check, MessageCircle } from "lucide-react";
 
 interface ServicePageProps {
   slug: string;
@@ -13,7 +13,7 @@ interface ServicePageProps {
   location: string;
   tagline: string;
   duration: string;
-  price: string;
+  price?: string;
   description: string;
   whatToExpect: string[];
   benefits: string[];
@@ -61,7 +61,8 @@ export function ServicePageTemplate({
                 {location}
               </span>
               <span className="text-white/50 text-sm">
-                {duration} | {price}
+                {duration}
+                {price && ` | ${price}`}
               </span>
             </div>
             <h1 className="heading-xl text-white mb-4">{fullName}</h1>
@@ -140,10 +141,12 @@ export function ServicePageTemplate({
                       <MapPin size={18} className="text-gold" />
                       <span className="text-text">{location}</span>
                     </div>
-                    <div className="flex items-center gap-3">
-                      <PoundSterling size={18} className="text-gold" />
-                      <span className="text-text">{price}</span>
-                    </div>
+                    {price && (
+                      <div className="flex items-center gap-3">
+                        <PoundSterling size={18} className="text-gold" />
+                        <span className="text-text">{price}</span>
+                      </div>
+                    )}
                   </div>
                   {bookingUrl ? (
                     <WixBookingLink bookingUrl={bookingUrl} className="btn-primary w-full text-center block">

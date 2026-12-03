@@ -176,38 +176,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Mother & Baby Clinic */}
-      <section className="section-padding bg-cream-dark">
-        <div className="container-narrow">
-          <FadeIn>
-            <div className="bg-white rounded-2xl p-8 md:p-12 shadow-sm">
-              <div className="flex items-start gap-4 mb-6">
-                <div className="w-16 h-16 rounded-full bg-gold/10 flex items-center justify-center shrink-0">
-                  <Heart className="text-gold" size={28} />
-                </div>
-                <div>
-                  <p className="text-gold tracking-[0.2em] uppercase text-xs mb-1">
-                    New Collaboration
-                  </p>
-                  <h3 className="heading-md text-charcoal">
-                    Mother & Baby Low-Cost Clinic
-                  </h3>
-                </div>
-              </div>
-              <p className="text-text mb-4">
-                We are quietly working behind the scenes on a new set-up for our
-                low-cost clinic. This updated space will allow us to better
-                support our community while keeping our care accessible to
-                everyone who needs it.
-              </p>
-              <p className="text-text font-medium">
-                Watch this space for updates
-              </p>
-            </div>
-          </FadeIn>
-        </div>
-      </section>
-
       {/* Sacred Journeys */}
       <SacredJourneysBanner heroImage={retreats.heroImage} />
 
